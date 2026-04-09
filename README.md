@@ -1,2 +1,2 @@
-# bengkel-maju-jayaJelita
+# bengkel-maju-jaya-jelita
 Aplikasi Bengkel Maju Jaya
